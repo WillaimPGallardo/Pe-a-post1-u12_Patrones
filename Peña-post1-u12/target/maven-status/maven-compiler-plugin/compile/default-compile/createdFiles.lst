@@ -1,0 +1,7 @@
+com\empresa\pedidos\infraestructura\persistencia\RepositorioPedidosJpa.class
+com\empresa\pedidos\infraestructura\persistencia\PedidoJpaRepository.class
+com\empresa\pedidos\adaptadores\facade\FachadaPedidos.class
+com\empresa\pedidos\infraestructura\notificaciones\NotificacionEmail.class
+com\empresa\pedidos\adaptadores\rest\PedidoController.class
+com\empresa\pedidos\aplicacion\ServicioPedidos.class
+com\empresa\pedidos\infraestructura\notificaciones\NotificacionLog.class
